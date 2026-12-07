@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "sha256": "2076ae9be292e8bc2dc77ccddfc965120e86f959d4872571d9707addd12aa6aa",
-  "signature": "7vi3YG7dN/C6fF7pdrDzXeGXceBMNt3f2744KGlwj47CVlBtkenE45A+gyOeP0lAd0vbCUIT449ZtXWV5lnzBA=="
+  "version": "1.8.1",
+  "sha256": "fc6b9a3f6e1454b8053c01bc266b20857a79aae082427d1b91c7b3bcbe0f5afa",
+  "signature": "XvNPoQdVWUZe2QKqnmw+g4Wu+56uMaju+LWIQUVSEcI7UjVaWai0pZxJ+6E+/4vVDuhIceTDitCN/3UCHCDCCA=="
 }
